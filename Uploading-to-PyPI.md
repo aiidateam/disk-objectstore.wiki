@@ -25,7 +25,7 @@ Only once
 Commits and tags in the code
 ----------------------------
 - First, update ``__version__`` in the code
-- merge into ``master``, commit, push, and create a new tag 'vX.X.X' from the commit in master (remember to push the tag as well!)
+- merge into ``master`` (via a PR so you can write a proper commit message for the new release), commit, push, and create a new tag 'vX.X.X' from the commit in master (remember to push the tag as well!)
 
 
 Then:
