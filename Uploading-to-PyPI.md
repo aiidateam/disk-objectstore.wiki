@@ -34,7 +34,7 @@ Update pip
 ----------
 1. clear the ``build/``, ``dist`` and ``disk-objectstore.egg-info`` folders
 
-2. ``git pull`` (possibly then checking out the tag to be sure of the version we are at)
+2. ``git fetch --all`` and ``git checkout vX.Y.Z`` (checking out the tag to be sure of the version we are at)
 
 3. ``python setup.py sdist bdist_wheel --universal``
 
