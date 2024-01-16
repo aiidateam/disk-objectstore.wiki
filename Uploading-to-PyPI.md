@@ -44,3 +44,8 @@ Update pip
 
 (to test:
    ``pip install disk-objectstore``)
+
+Create a release on GitHub
+==========================
+
+Make sure to also create a new release on GitHub, based on the last tag
